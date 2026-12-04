@@ -57,7 +57,8 @@ dccmcp search --query "remember ui workflow" --dcc-type <host>
 dccmcp marketplace add dcc-mcp/dcc-ui-workflow-memory
 dccmcp marketplace install dcc-ui-workflow-memory --reload
 dccmcp load-skill ui-workflow-memory --dcc-type <host>
-dccmcp dcc-ui-workflow-memory find_ui_workflows --help
+dccmcp describe <tool-slug>
+dccmcp call <tool-slug> --json '{"dcc":"<host>"}'
 dccmcp mcp initialize --url http://127.0.0.1:9765/mcp
 ```
 
